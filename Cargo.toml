@@ -7,7 +7,7 @@ authors = [
     "Kris Nuttycombe <kris@electriccoin.co>"
 ]
 homepage = "https://github.com/zcash/librustzcash"
-repository = "https://github.com/zcash/librustzcash"
+repository = "https://github.com/zcashme/zns-zcash_primitives"
 readme = "README.md"
 license = "MIT OR Apache-2.0"
 edition = "2024"
@@ -40,8 +40,8 @@ memuse = { version = "0.2.2", default-features = false }
 ff = { version = "0.14", default-features = false }
 jubjub = "0.11"
 nonempty = { version = "0.11", default-features = false }
-# The `craftsoldier/orchard` fork of `orchard 0.17.0`.
-orchard = { git = "https://github.com/craftsoldier/orchard.git", rev = "4174cc2a242bda99fc5f3a3c9c850328e2d203d6", default-features = false }
+# The ZNS fork of `orchard 0.17.0`, https://github.com/zcashme/orchard.
+orchard = { git = "https://github.com/zcashme/orchard.git", tag = "zns-orchard-v0.17.0", default-features = false }
 sapling = { package = "sapling-crypto", version = "0.10", default-features = false }
 
 # - Note Commitment Trees
@@ -85,7 +85,7 @@ rand = { version = "0.10", default-features = false, features = ["sys_rng"] }
 rand_xorshift = "0.5"
 transparent = { package = "zcash_transparent", version = "0.13", default-features = false, features = ["test-dependencies", "pq-verification"] }
 sapling = { package = "sapling-crypto", version = "0.10", default-features = false, features = ["test-dependencies"] }
-orchard = { git = "https://github.com/craftsoldier/orchard.git", rev = "4174cc2a242bda99fc5f3a3c9c850328e2d203d6", default-features = false, features = ["test-dependencies"] }
+orchard = { git = "https://github.com/zcashme/orchard.git", tag = "zns-orchard-v0.17.0", default-features = false, features = ["test-dependencies"] }
 zcash_protocol = { version = "0.12.0", default-features = false, features = ["local-consensus", "test-dependencies"] }
 zip32 = { version = "0.3", default-features = false }
 zpq-blake2-160 = { version = "0.4", default-features = false, features = ["sign"] }
@@ -144,8 +144,8 @@ no-expensive-tests = []
 ## non-standard fees.
 non-standard-fees = []
 
-## Enables `Builder::add_ironwood_output_with_rseed`. Not covered by semver.
-unstable-bound-notes = ["orchard/unstable-bound-notes"]
+## Enables `Builder::add_ironwood_output_with_rseed`, for ZNS Name Notes. Not covered by semver.
+unsafe-zns = ["orchard/unsafe-zns"]
 
 [lib]
 bench = false

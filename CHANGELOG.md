@@ -11,15 +11,18 @@ workspace.
 ## [Unreleased]
 
 ### Added
-- `unstable-bound-notes` feature flag. The following API is available behind it,
+- `unsafe-zns` feature flag. The following API is available behind it,
   is not covered by the crate's semver stability guarantees, and may change in
   any future release:
   - `zcash_primitives::transaction::builder::Builder::add_ironwood_output_with_rseed`
 
 ### Changed
-- The `orchard` dependency is the `craftsoldier/orchard` fork of `orchard 0.17.0`,
-  which adds `orchard::builder::Builder::add_output_with_rseed` behind its
-  `unstable-bound-notes` feature flag.
+- The `orchard` dependency is the ZNS fork of `orchard 0.17.0`
+  (`zcashme/orchard`, tag `zns-orchard-v0.17.0`), which adds
+  `orchard::builder::Builder::add_output_with_rseed` behind its `unsafe-zns`
+  feature flag.
+- Published from https://github.com/zcashme/zns-zcash_primitives, for ZNS Name
+  Notes.
 
 ## [0.32.0] - 2026-12-14
 

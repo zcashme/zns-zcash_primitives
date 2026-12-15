@@ -1304,7 +1304,7 @@ checksum = "b410bbe7e14ab526a0e86877eb47c6996a2bd7746f027ba551028c925390e4e9"
 [[package]]
 name = "orchard"
 version = "0.17.0"
-source = "git+https://github.com/craftsoldier/orchard.git?rev=4174cc2a242bda99fc5f3a3c9c850328e2d203d6#4174cc2a242bda99fc5f3a3c9c850328e2d203d6"
+source = "git+https://github.com/zcashme/orchard.git?tag=zns-orchard-v0.17.0#2bbeea4d0cf5416def2e181fce2b90433f3359aa"
 dependencies = [
  "aes",
  "bitvec",

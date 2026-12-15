@@ -1743,7 +1743,7 @@ impl<P: consensus::Parameters, U> Builder<P, U> {
     /// Adds an Ironwood recipient to the transaction, with a caller-provided `rseed`.
     ///
     /// See [`orchard::builder::Builder::add_output_with_rseed`].
-    #[cfg(feature = "unstable-bound-notes")]
+    #[cfg(feature = "unsafe-zns")]
     pub fn add_ironwood_output_with_rseed<FE>(
         &mut self,
         ovk: Option<orchard::keys::OutgoingViewingKey>,
@@ -4876,7 +4876,7 @@ mod tests {
     }
 
     #[test]
-    #[cfg(all(feature = "circuits", feature = "unstable-bound-notes"))]
+    #[cfg(all(feature = "circuits", feature = "unsafe-zns"))]
     fn ironwood_output_with_rseed_carries_the_provided_rseed() {
         let spend_fvk = orchard::keys::FullViewingKey::from(
             &orchard::keys::SpendingKey::from_bytes([7; 32]).unwrap(),

@@ -1302,43 +1302,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b410bbe7e14ab526a0e86877eb47c6996a2bd7746f027ba551028c925390e4e9"
 
 [[package]]
-name = "orchard"
-version = "0.17.0"
-source = "git+https://github.com/zcashme/orchard.git?tag=zns-orchard-v0.17.0#2bbeea4d0cf5416def2e181fce2b90433f3359aa"
-dependencies = [
- "aes",
- "bitvec",
- "blake2b_simd",
- "corez",
- "ff",
- "fpe",
- "getset",
- "group",
- "halo2_gadgets",
- "halo2_poseidon",
- "halo2_proofs",
- "hex",
- "incrementalmerkletree",
- "lazy_static",
- "memuse",
- "nonempty",
- "pasta_curves",
- "proptest",
- "rand 0.10.3",
- "rand_core 0.10.1",
- "rayon",
- "reddsa",
- "serde",
- "sinsemilla",
- "subtle",
- "tracing",
- "visibility",
- "zcash_note_encryption",
- "zcash_spec",
- "zip32",
-]
-
-[[package]]
 name = "pairing"
 version = "0.24.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2434,42 +2397,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "zcash_primitives"
-version = "0.32.0"
-dependencies = [
- "assert_matches",
- "blake2b_simd",
- "bls12_381",
- "corez",
- "criterion",
- "document-features",
- "equihash",
- "ff",
- "hex",
- "incrementalmerkletree",
- "jubjub",
- "memuse",
- "nonempty",
- "orchard",
- "pprof",
- "proptest",
- "rand 0.10.3",
- "rand_core 0.10.1",
- "rand_xorshift",
- "redjubjub",
- "sapling-crypto",
- "secp256k1",
- "sha2 0.10.8",
- "zcash_encoding",
- "zcash_note_encryption",
- "zcash_protocol",
- "zcash_script",
- "zcash_transparent",
- "zip32",
- "zpq-blake2-160",
-]
-
-[[package]]
 name = "zcash_protocol"
 version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2577,6 +2504,80 @@ dependencies = [
  "memuse",
  "subtle",
  "zcash_spec",
+]
+
+[[package]]
+name = "zns-orchard"
+version = "0.17.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "59d757d3b30a86d0dcdae354d66a964f0535885cfdc5d5f4721053188652792d"
+dependencies = [
+ "aes",
+ "bitvec",
+ "blake2b_simd",
+ "corez",
+ "ff",
+ "fpe",
+ "getset",
+ "group",
+ "halo2_gadgets",
+ "halo2_poseidon",
+ "halo2_proofs",
+ "hex",
+ "incrementalmerkletree",
+ "lazy_static",
+ "memuse",
+ "nonempty",
+ "pasta_curves",
+ "proptest",
+ "rand 0.10.3",
+ "rand_core 0.10.1",
+ "rayon",
+ "reddsa",
+ "serde",
+ "sinsemilla",
+ "subtle",
+ "tracing",
+ "visibility",
+ "zcash_note_encryption",
+ "zcash_spec",
+ "zip32",
+]
+
+[[package]]
+name = "zns-zcash_primitives"
+version = "0.32.0"
+dependencies = [
+ "assert_matches",
+ "blake2b_simd",
+ "bls12_381",
+ "corez",
+ "criterion",
+ "document-features",
+ "equihash",
+ "ff",
+ "hex",
+ "incrementalmerkletree",
+ "jubjub",
+ "memuse",
+ "nonempty",
+ "pprof",
+ "proptest",
+ "rand 0.10.3",
+ "rand_core 0.10.1",
+ "rand_xorshift",
+ "redjubjub",
+ "sapling-crypto",
+ "secp256k1",
+ "sha2 0.10.8",
+ "zcash_encoding",
+ "zcash_note_encryption",
+ "zcash_protocol",
+ "zcash_script",
+ "zcash_transparent",
+ "zip32",
+ "zns-orchard",
+ "zpq-blake2-160",
 ]
 
 [[package]]

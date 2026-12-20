@@ -1,12 +1,11 @@
 [package]
 name = "zcash_primitives"
 description = "Rust implementations of the Zcash primitives"
-version = "0.32.0"
+version = "0.32.1"
 authors = [
     "Jack Grigg <jack@z.cash>",
     "Kris Nuttycombe <kris@electriccoin.co>"
 ]
-homepage = "https://github.com/zcash/librustzcash"
 repository = "https://github.com/zcashme/zns-zcash_primitives"
 readme = "README.md"
 license = "MIT OR Apache-2.0"
@@ -21,8 +20,8 @@ rustdoc-args = ["--cfg", "docsrs"]
 [dependencies]
 equihash = { version = "0.3", default-features = false }
 zcash_encoding = { version = "0.6.0", default-features = false }
-zcash_protocol = { version = "0.12.0", default-features = false }
-zcash_script = { version = "0.7", default-features = false }
+zcash_protocol = { version = "0.12.1", default-features = false }
+zcash_script = { version = "0.7.1", default-features = false }
 
 # Dependencies exposed in a public API:
 # (Breaking upgrades to these require a breaking upgrade to this crate.)
@@ -51,7 +50,7 @@ incrementalmerkletree = { version = "0.9", default-features = false, features = 
 proptest = { version = "1.12", optional = true }
 
 # - Transparent protocol
-transparent = { package = "zcash_transparent", version = "0.13", default-features = false }
+transparent = { package = "zcash_transparent", version = "0.13.1", default-features = false }
 
 # - Transparent inputs
 #   - `SecretKey` and `PublicKey` types exposed
@@ -83,10 +82,10 @@ proptest = "1.12"
 assert_matches = "1.5"
 rand = { version = "0.10", default-features = false, features = ["sys_rng"] }
 rand_xorshift = "0.5"
-transparent = { package = "zcash_transparent", version = "0.13", default-features = false, features = ["test-dependencies", "pq-verification"] }
+transparent = { package = "zcash_transparent", version = "0.13.1", default-features = false, features = ["test-dependencies", "pq-verification"] }
 sapling = { package = "sapling-crypto", version = "0.10", default-features = false, features = ["test-dependencies"] }
 orchard = { git = "https://github.com/zcashme/orchard.git", tag = "zns-orchard-v0.17.0", default-features = false, features = ["test-dependencies"] }
-zcash_protocol = { version = "0.12.0", default-features = false, features = ["local-consensus", "test-dependencies"] }
+zcash_protocol = { version = "0.12.1", default-features = false, features = ["local-consensus", "test-dependencies"] }
 zip32 = { version = "0.3", default-features = false }
 zpq-blake2-160 = { version = "0.4", default-features = false, features = ["sign"] }
 
@@ -94,10 +93,6 @@ zpq-blake2-160 = { version = "0.4", default-features = false, features = ["sign"
 pprof = { version = "0.15", features = ["criterion", "flamegraph"] }
 
 [features]
-## Enables carrying explicit V7 fee and ZIP 233 amounts through PCZT construction.
-## This API accompanies the unstable PCZT v3 encoding.
-unstable-pczt-v3 = []
-
 default = ["multicore", "std", "circuits"]
 std = [
     "document-features",
